@@ -1,0 +1,6 @@
+@API.SOLID_HostAddress = http://localhost:5027
+
+GET {{API.SOLID_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
